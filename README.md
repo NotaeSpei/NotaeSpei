@@ -19,6 +19,4 @@ Fascinated by the process of turning low-level systems and algorithms into inter
 
 
 Here's a piece I particularly admire from the work of Inigo Quilez (2002).
-<p align="center">
-  <img src="quilez.png" width="600" alt="Inigo Quilez artwork">
-</p>
+![Inigo Quilez artwork](image.png)
