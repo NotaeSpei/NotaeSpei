@@ -2,12 +2,7 @@
 
 **`Aspiring Graphics Programmer`**
 
-Computer Science student based in Italy, currently learning real-time rendering and low-level systems programming from the ground up.
-
-I am also working on Grapheus — a rudimental renderer written in D — as a learning project to explore engine architecture, graphics pipelines, and the foundations of modern rendering techniques.
-
-Fascinated by the process of turning low-level systems and algorithms into interactive visual experiences.
-
+Computer Science student based in Italy, currently learning real-time rendering and low-level systems programming from the ground up. I am also working on Grapheus — a rudimental renderer written in D — as a learning project to explore engine architecture, graphics pipelines, and the foundations of modern rendering techniques. Fascinated by the process of turning low-level systems and algorithms into interactive visual experiences.
 
 #### Laguages and Tools
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -17,6 +12,6 @@ Fascinated by the process of turning low-level systems and algorithms into inter
 ![D](https://img.shields.io/badge/d-%23B03931.svg?style=for-the-badge&logo=d&logoColor=white)
 ![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)
 
-
 Here's a piece I particularly admire from the work of Inigo Quilez (2002).
+
 ![Inigo Quilez artwork](image.png)
