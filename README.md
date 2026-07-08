@@ -1,6 +1,6 @@
 # Federico Notarangelo
 
-**`Aspiring Graphics Programmer`**
+**`Aspiring Generalist Engine Programmer`**
 
 Computer Science student based in Italy, currently learning real-time rendering and low-level systems programming from the ground up. I am also working on Grapheus — a rudimentary renderer written in D — as a learning project to explore engine architecture, graphics pipelines, and the foundations of modern rendering techniques. Fascinated by the process of turning low-level systems and algorithms into interactive visual experiences.
 
